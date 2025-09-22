@@ -1,0 +1,95 @@
+body{
+    margin: 0;
+    height: 100vh;
+}
+
+p{
+    margin: 0;
+}
+
+#mainContent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 100%;
+    padding: 10px;
+    font-family: Roboto;
+    background-color: rgb(84, 84, 84);
+    transition: background-color 1s ease;
+}
+#mainContent.cold{
+    background-color: rgb(30, 175, 186);
+}
+#mainContent.medium{
+    background-color: rgb(208, 173, 0);
+}
+#mainContent.warm{
+    background-color: rgb(212, 106, 0);
+}
+#mainContent.hot{
+    background-color: rgb(183, 0, 0);
+}
+
+#header{
+    text-align: center;
+    font-size: 40px;
+    color: white;
+}
+
+#searchInput{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    font-size: 40px;
+    width: 200px;
+    color: white;
+}
+
+#searchInput:focus{
+    outline: none;
+}
+
+#results{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 50px;
+    width: 80vw;
+    font-size: 40px;
+    color: white;
+}
+
+#temp{
+    font-size: 60px;
+}
+
+.bold-span{
+    font-weight: bold;
+}
+
+.more-info{
+    border-bottom: 3px solid white;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+    padding-bottom: 10px;
+    max-height: 40px;
+    overflow: hidden;
+    transition: max-height 1s ease, padding 0.3s ease;
+}
+
+.more-info:hover{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.visible{
+    max-height: 300px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
